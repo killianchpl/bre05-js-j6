@@ -2,7 +2,7 @@ let champTexte = document.getElementById('texte');
 let champSelect = document.getElementById('choix');
 let champTextarea = document.getElementById('message');
 
-champTexte.addEventListener('input', function() {
+champTexte.addEventListener('change', function() {
     let valeur = champTexte.value;
     console.log('Texte :', valeur);
 });
@@ -12,7 +12,7 @@ champSelect.addEventListener('change', function() {
     console.log('Choix :', valeur);
 });
 
-champTextarea.addEventListener('input', function() {
+champTextarea.addEventListener('change', function() {
     let valeur = champTextarea.value;
     console.log('Message :', valeur);
 });
